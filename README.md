@@ -1,5 +1,7 @@
 # RealHomes Cloud Studio - API
 
+> _Internal developer documentation I wrote for my team at InspiryThemes, shared here as a writing sample. It explains how the RealHomes Cloud Studio template library is structured, built, and deployed._
+
 This repository holds the template library data that powers the Cloud Studio plugin. It is designed to be served as a static file host (S3 server).
 
 **Never edit `manifest.json` by hand.** Always run `php build.php` to regenerate it from the source files.
